@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course RegistationForm</title>
+    <style>
+        h1{
+            text-align: center;
+            color: black;
+            background-color: chocolate;
+            margin-left: 33%;
+            margin-right: 30%;
+        }
+        body{
+            background-color: blanchedalmond;
+        }
+        fieldset{
+            margin-left: 40%;
+            width: 300px;
+            height: 260px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>COURSE REGISTATION FORM</h1>
+    <form action="">
+        <fieldset>
+            <legend>User Details</legend>
+            <label for="name">First Name:</label>
+            <input type="text" id="name" name="name"><br>
+            <label for="ls">Last Name:</label>
+            <input type="text" id="ls" name="ls"><br>
+            <label for="num">Mobil Number:</label>
+            <input type="number" name="num" id="num"><br>
+            <label for="em">Email:</label>
+            <input type="email" name="em" id="em"><br>
+            <label for="pwd">Password:</label>
+            <input type="password" name="pw" id="pwd"><br>
+            <label for="cpwd">Conform Password</label>
+            <input type="password" name="cpwd" id="cpwd"><br>
+            <label for="dob">DOB</label>
+            <input type="date" name="dob" id="dob"><br>
+            <label for="gen">Gender</label>
+            <input type="radio" name="gen" id="">
+            <label for="gen">Male</label>
+            <input type="radio" name="gen" id="">
+            <label for="gen">Female</label>
+            <input type="radio" name="gen" id="">
+             <label for="gen">Other</label><br>
+             <label for="np"> Select Country:</label>
+             <select name="np" id="">
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+             </select>
+           </fieldset>
+           <fieldset>
+            <legend>Course Details</legend>
+            <label for="cp">Select Courses</label>
+            <select name="cp" id="">
+                <option value="">Java</option>
+                <option value="">Python</option>
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">React</option>
+                
+                
+            </select><br>
+            <label for="ac">Text About Coures</label>
+            <textarea name="ac" id="ac" cols="30" rows="10"></textarea>
+            <input type="submit" value="Submit"><br>
+           <input type="reset" value="Reset">
+           </fieldset>
+           
+    </form>
+    
+</body>
+</html>

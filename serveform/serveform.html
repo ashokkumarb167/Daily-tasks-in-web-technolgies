@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            background-color: azure;
+            height: 600px;
+            width: 400px;
+            font-size: 20px;
+            margin-left: 36%;
+            text-align: center;
+            box-shadow: 0px 1px 2px 3px black;
+
+        }
+        button{
+            width: 100px;
+            height: 50px;
+            font-size: large;
+            background-color: aqua;
+            color: white;
+        }
+        h1{
+            color: brown;
+        }
+        ol{
+            text-align: left;
+            list-style: none;
+            margin-left: 80px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1>College Serve Form</h1>
+        <label for="name">Enter Name:</label><br>
+        <input type="text" name="name" id="name" required><br>
+        <label for="Email">Email:</label><br>
+        <input type="email" name="Email" id="Email" required><br>
+        <label for="num">Mobile No:</label><br>
+        <input type="number" name="num" id="num" required><br>
+        <label for="Col">Select College:</label><br>
+        <select name="col" id="col">
+            <option value=""> Mohan Babu University</option>
+            <option value="">SVEC</option>
+            <option value="">IIT</option>
+            <option value="">VVIT</option>
+            <option value="">SRM</option>
+            <option value="">Geetham University</option>
+            <option value="">Andhra University</option>
+        </select><br>
+        <label for="radio"> Give Rating:</label>
+        <ol>
+            <li><input type="radio" name="radio" id="radio">⭐ </li>
+            <li><input type="radio" name="radio" id="radio">⭐⭐</li>
+             <li><input type="radio" name="radio" id="radio">⭐⭐⭐ </li>
+            <li><input type="radio" name="radio" id="radio">⭐⭐⭐⭐</li>
+            <li><input type="radio" name="radio" id="radio">⭐⭐⭐⭐⭐</li>
+        </ol>
+        
+        <label for="feed">Give Feedback:</label><br>
+        <textarea name="feed" id="feed" cols="30" rows="2"></textarea><br>
+        <button>SubMit</button>
+
+
+    </form>
+    
+</body>
+</html>
